@@ -2,7 +2,7 @@
 
 从 Obsidian 整理上传的文章与系列，一篇一个 Markdown 文件，内容以中文为主。
 
-**边界**：只放自己写的内容。工具笔记放 [vika--](https://github.com/guangzhu-li/vika--)，话题资料放 [Workbuddy](https://github.com/guangzhu-li/Workbuddy)。
+**边界**：只放自己写的内容。工具笔记放 [tech-learning](https://github.com/guangzhu-li/tech-learning)，话题资料放 [topics-library](https://github.com/guangzhu-li/topics-library)。
 
 ## 文章索引
 
@@ -16,7 +16,5 @@
 ## 上传约定
 
 见 [essays/README.md](essays/README.md)：文件命名、元信息、公开范围。
-
-> 本库将改名为 writings，改名后本页即为总索引。
 
 最后更新：2026-12-22
